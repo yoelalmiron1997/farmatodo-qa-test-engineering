@@ -1,0 +1,272 @@
+{
+ "schema_version": 1,
+ "run": {
+  "run_id": "50885948673",
+  "run_attempt": 1,
+  "workflow": "performance",
+  "scope": "performance",
+  "trigger": "schedule",
+  "commit_sha": "8bb0747a924aae04e4a1c25b3f83cfad38af55bd",
+  "ref": "refs/heads/master",
+  "repository": "yoelalmiron1997/farmatodo-qa-test-engineering",
+  "run_url": "https://github.com/yoelalmiron1997/farmatodo-qa-test-engineering/actions/runs/50885948673",
+  "started_at": "2026-12-21T19:56:58.805753Z",
+  "finished_at": "2026-12-21T19:57:31.810352Z",
+  "random_seed": null,
+  "reruns_configured": 0
+ },
+ "environment": {
+  "kind": "github-actions",
+  "os": "ubuntu26",
+  "python": "3.12.3",
+  "pytest": "9.1.1",
+  "selenium": "4.51.0",
+  "browser": {
+   "name": "chrome",
+   "version": "159.0.8154.58",
+   "driver_version": "159.0.8154.59",
+   "headless": true,
+   "viewport": "1366x768"
+  },
+  "target_urls": [
+   "https://wordcounter.net/"
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "TC-PERF-001",
+   "title": "Tiempo de navegación de WordCounter",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:239f1e2ca2b3b823",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/performance/test_performance.py::test_navigation_timing",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 25.0859,
+       "started_at": "2026-12-21T19:56:59.250985Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-PERF-002",
+   "title": "Tiempo de respuesta del contador",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:fa3eb264afd92e55",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/performance/test_performance.py::test_counter_update_latency",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 1.9805,
+       "started_at": "2026-12-21T19:57:26.082826Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-PERF-003",
+   "title": "Tiempo de actualización de Keyword Density",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:a5238cdc769cc500",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/performance/test_performance.py::test_keyword_density_update_latency",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 1.9799,
+       "started_at": "2026-12-21T19:57:29.750237Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  }
+ ],
+ "performance": [
+  {
+   "case_id": "TC-PERF-001",
+   "series": "navigation_ttfb",
+   "unit": "ms",
+   "samples": [
+    87.0,
+    96.4,
+    79.3,
+    78.2,
+    102.8
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  },
+  {
+   "case_id": "TC-PERF-001",
+   "series": "navigation_dcl",
+   "unit": "ms",
+   "samples": [
+    314.3,
+    327.5,
+    287.1,
+    310.4,
+    330.9
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  },
+  {
+   "case_id": "TC-PERF-001",
+   "series": "navigation_load",
+   "unit": "ms",
+   "samples": [
+    1129.4,
+    1022.7,
+    883.8,
+    998.0,
+    1045.4
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  },
+  {
+   "case_id": "TC-PERF-001",
+   "series": "editor_ready",
+   "unit": "ms",
+   "samples": [
+    1458.98,
+    1354.19,
+    1061.08,
+    1155.94,
+    1199.01
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  },
+  {
+   "case_id": "TC-PERF-002",
+   "series": "end_to_end",
+   "unit": "ms",
+   "samples": [
+    329.8,
+    314.65,
+    327.52,
+    327.84,
+    329.29
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": 25.0
+  },
+  {
+   "case_id": "TC-PERF-002",
+   "series": "in_browser",
+   "unit": "ms",
+   "samples": [
+    303.2,
+    306.4,
+    302.9,
+    303.1,
+    303.0
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  },
+  {
+   "case_id": "TC-PERF-003",
+   "series": "end_to_end",
+   "unit": "ms",
+   "samples": [
+    337.17,
+    310.58,
+    328.37,
+    326.2,
+    327.47
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": 25.0
+  },
+  {
+   "case_id": "TC-PERF-003",
+   "series": "in_browser",
+   "unit": "ms",
+   "samples": [
+    304.1,
+    303.5,
+    302.9,
+    303.1,
+    302.9
+   ],
+   "invalid_samples": 0,
+   "warmup_discarded": 1,
+   "poll_resolution_ms": null
+  }
+ ],
+ "summary": {
+  "specified": 3,
+  "executed": 3,
+  "passed": 3,
+  "flaky": 0,
+  "failed": 0,
+  "skipped": 0,
+  "blocked": 0,
+  "not_run": 0,
+  "attempts": 3,
+  "retries": 0,
+  "cases_with_retries": 0,
+  "flaky_rate": 0.0,
+  "first_attempt_pass_rate": 1.0,
+  "final_pass_rate": 1.0,
+  "duration_s": 33.004599,
+  "mean_case_duration_s": 9.6821,
+  "failures_by_category": {}
+ },
+ "gate": {
+  "decision": "pass",
+  "reasons": []
+ }
+}
