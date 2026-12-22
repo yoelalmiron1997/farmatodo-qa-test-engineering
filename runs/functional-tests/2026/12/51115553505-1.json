@@ -1,0 +1,4780 @@
+{
+ "schema_version": 1,
+ "run": {
+  "run_id": "51115553505",
+  "run_attempt": 1,
+  "workflow": "functional-tests",
+  "scope": "functional",
+  "trigger": "schedule",
+  "commit_sha": "8bb0747a924aae04e4a1c25b3f83cfad38af55bd",
+  "ref": "refs/heads/master",
+  "repository": "yoelalmiron1997/farmatodo-qa-test-engineering",
+  "run_url": "https://github.com/yoelalmiron1997/farmatodo-qa-test-engineering/actions/runs/51115553505",
+  "started_at": "2026-12-22T16:54:26.452444Z",
+  "finished_at": "2026-12-22T16:56:36.711176Z",
+  "random_seed": 3813949892,
+  "reruns_configured": 2
+ },
+ "environment": {
+  "kind": "github-actions",
+  "os": "ubuntu26",
+  "python": "3.12.3",
+  "pytest": "9.1.1",
+  "selenium": "4.51.0",
+  "browser": {
+   "name": "chrome",
+   "version": "159.0.8154.58",
+   "driver_version": "159.0.8154.59",
+   "headless": true,
+   "viewport": "1366x768"
+  },
+  "target_urls": [
+   "https://wordcounter.net/"
+  ]
+ },
+ "cases": [
+  {
+   "case_id": "TC-ALG-001",
+   "title": "Salida exacta del ejemplo del PDF",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:ab7f5a38bad3736c",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_pdf_example_output_matches_golden_byte_for_byte",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0017,
+       "started_at": "2026-12-22T16:54:26.946198Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-002",
+   "title": "Conteo de palabras",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:ee9f1b81af435b84",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_word_count[dos-lineas]",
+     "param_id": "dos-lineas",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.957227Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_word_count[separadores-multiples]",
+     "param_id": "separadores-multiples",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.704455Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_word_count[solo-saltos]",
+     "param_id": "solo-saltos",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.955098Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_word_count[vacio]",
+     "param_id": "vacio",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.693454Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-003",
+   "title": "Conteo de caracteres sin saltos de línea",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:44e4956c1d572442",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_character_count_excludes_line_breaks[crlf]",
+     "param_id": "crlf",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.699449Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_character_count_excludes_line_breaks[espacio]",
+     "param_id": "espacio",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.701636Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_character_count_excludes_line_breaks[lf]",
+     "param_id": "lf",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.695893Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_character_count_excludes_line_breaks[salto-final]",
+     "param_id": "salto-final",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.700905Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_character_count_excludes_line_breaks[tab]",
+     "param_id": "tab",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.956509Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-004",
+   "title": "Orden por frecuencia y desempate alfabético",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:146af76db697a939",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_sorted_by_frequency_then_alphabetically[descendente]",
+     "param_id": "descendente",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.703727Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_sorted_by_frequency_then_alphabetically[empate-alfabetico]",
+     "param_id": "empate-alfabetico",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.698736Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-005",
+   "title": "Archivo vacío",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:39c0f2463e90e169",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_empty_file[solo-saltos]",
+     "param_id": "solo-saltos",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0005,
+       "started_at": "2026-12-22T16:54:27.694661Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_empty_file[vacio]",
+     "param_id": "vacio",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:26.950428Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-006",
+   "title": "Errores de lectura",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:da4733488805705d",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_invalid_utf8_reports_error",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:27.702611Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_missing_file_reports_error",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:27.705431Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_utf8_bom_is_not_counted",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:26.953982Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-007",
+   "title": "Puntuación y mayúsculas",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:913831e93928cec0",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_punctuation_and_case_are_normalized",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.697993Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-008",
+   "title": "Unicode: acentos, ñ y normalización",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:9600696a0bb4449a",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_nfc_and_nfd_forms_are_unified",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.951553Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_unicode_words_are_not_split",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.697281Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-009",
+   "title": "Histograma",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:8162f37c1ffb7323",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_histogram_flag_appends_bars",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:26.957960Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_histogram_is_proportional_and_keeps_order",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.700123Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_report_uses_singular_for_one",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.952259Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-010",
+   "title": "Escalamiento lineal (informativo)",
+   "priority": "P2",
+   "level": "unit",
+   "spec_hash": "sha256:c51012725df4dca7",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_scaling_is_roughly_linear",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.7334,
+       "started_at": "2026-12-22T16:54:26.959093Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-ALG-011",
+   "title": "Separadores de espacio en blanco",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:2982e0a950cb0db3",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_whitespace_variants_separate_words[espacios]",
+     "param_id": "espacios",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.955801Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_whitespace_variants_separate_words[nbsp]",
+     "param_id": "nbsp",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.696630Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_word_frequency.py::test_whitespace_variants_separate_words[tab]",
+     "param_id": "tab",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.952980Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-DEL-001",
+   "title": "Reproducibilidad desde el README",
+   "priority": "P1",
+   "level": "integration",
+   "spec_hash": "sha256:a2b63f662e9c8862",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_documented_algorithm_command_prints_pdf_example",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0344,
+       "started_at": "2026-12-22T16:54:27.823337Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv run mkdocs serve]",
+     "param_id": "uv run mkdocs serve",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.861174Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv run pytest tests/e2e]",
+     "param_id": "uv run pytest tests/e2e",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.860555Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv run pytest tests/unit]",
+     "param_id": "uv run pytest tests/unit",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.859142Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv run qa specs validate]",
+     "param_id": "uv run qa specs validate",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.859803Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv run word-frequency data/samples/farmatodo_example.txt]",
+     "param_id": "uv run word-frequency data/samples/farmatodo_example.txt",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.858449Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_readme_smoke.py::test_readme_documents_command[uv sync --group dev]",
+     "param_id": "uv sync --group dev",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.861814Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-001",
+   "title": "Clasificación de intentos y flaky observado",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:51bffe2893802420",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[blocked]",
+     "param_id": "blocked",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.953195Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[fail-fail-pass]",
+     "param_id": "fail-fail-pass",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.955475Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[fail-pass]",
+     "param_id": "fail-pass",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.952469Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[fail-sin-reintento]",
+     "param_id": "fail-sin-reintento",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.966275Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[fail-x3]",
+     "param_id": "fail-x3",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.964915Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[pass]",
+     "param_id": "pass",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.960877Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[sin-intentos]",
+     "param_id": "sin-intentos",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.964173Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_attempt_sequence_classification[skip]",
+     "param_id": "skip",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.962952Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_case_status_is_worst_execution[statuses0-FAIL]",
+     "param_id": "statuses0-FAIL",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.958259Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_case_status_is_worst_execution[statuses1-FLAKY]",
+     "param_id": "statuses1-FLAKY",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.954107Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_case_status_is_worst_execution[statuses2-BLOCKED]",
+     "param_id": "statuses2-BLOCKED",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.954810Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_case_status_is_worst_execution[statuses3-PASS]",
+     "param_id": "statuses3-PASS",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.958937Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_case_status_is_worst_execution[statuses4-NOT_RUN]",
+     "param_id": "statuses4-NOT_RUN",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.956880Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_categories_are_extensible_without_code_changes",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.960222Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[AssertionError-esperado 9, actual 8-assertion]",
+     "param_id": "AssertionError-esperado 9, actual 8-assertion",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.967782Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[BlockedPrecondition-None-external_dependency]",
+     "param_id": "BlockedPrecondition-None-external_dependency",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.965614Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[NoSuchElementException--element_not_found]",
+     "param_id": "NoSuchElementException--element_not_found",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.961583Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[None-None-unknown]",
+     "param_id": "None-None-unknown",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.968442Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[SessionNotCreatedException--browser_driver]",
+     "param_id": "SessionNotCreatedException--browser_driver",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.959640Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[StaleElementReferenceException--stale_element]",
+     "param_id": "StaleElementReferenceException--stale_element",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.962284Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[ValueError-otra cosa-unknown]",
+     "param_id": "ValueError-otra cosa-unknown",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.956189Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[WebDriverException-chrome not reachable-browser_driver]",
+     "param_id": "WebDriverException-chrome not reachable-browser_driver",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.957588Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[WebDriverException-unknown error: net::ERR_NAME_NOT_RESOLVED-network]",
+     "param_id": "WebDriverException-unknown error: net::ERR_NAME_NOT_RESOLVED-network",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.967059Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_failure_categories[selenium.common.exceptions.TimeoutException--timeout]",
+     "param_id": "selenium.common.exceptions.TimeoutException--timeout",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.951717Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_flaky_classification.py::test_flaky_is_never_reported_as_clean_pass",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.963535Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-002",
+   "title": "Agregación de indicadores y denominadores",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:52b492870b9879aa",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_summary_metrics.py::test_parametrized_case_counts_once_with_worst_status",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.818719Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_summary_metrics.py::test_rates_are_none_without_executions",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.817176Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_summary_metrics.py::test_summary_counts_cases_and_attempts_separately",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:27.817907Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-003",
+   "title": "Repositorio de historial",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:cdd373536d315571",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_empty_history_returns_empty_list[filesystem]",
+     "param_id": "filesystem",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.807512Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_empty_history_returns_empty_list[memoria]",
+     "param_id": "memoria",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.813160Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_filesystem_layout_is_partitioned_by_workflow_and_month",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0005,
+       "started_at": "2026-12-22T16:54:27.815840Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_runs_are_returned_in_chronological_order[filesystem]",
+     "param_id": "filesystem",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0015,
+       "started_at": "2026-12-22T16:54:27.808511Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_runs_are_returned_in_chronological_order[memoria]",
+     "param_id": "memoria",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.810939Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_same_run_is_never_overwritten[filesystem]",
+     "param_id": "filesystem",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0008,
+       "started_at": "2026-12-22T16:54:27.814138Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_history_repository.py::test_same_run_is_never_overwritten[memoria]",
+     "param_id": "memoria",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.812063Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-004",
+   "title": "Validador de especificaciones y trazabilidad",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:ee545de5bc690278",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[automatizado-sin-test]",
+     "param_id": "automatizado-sin-test",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.707635Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[enlace-invalido]",
+     "param_id": "enlace-invalido",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.798086Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[id-duplicado]",
+     "param_id": "id-duplicado",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.805465Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[marker-huerfano]",
+     "param_id": "marker-huerfano",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.802509Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[nombre-archivo]",
+     "param_id": "nombre-archivo",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.804720Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[override-justificado]",
+     "param_id": "override-justificado",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.803300Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[prioridad-sin-override]",
+     "param_id": "prioridad-sin-override",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.708398Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[requisito-inexistente]",
+     "param_id": "requisito-inexistente",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.801017Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[secciones]",
+     "param_id": "secciones",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.800243Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_each_inconsistency_is_detected[test-sin-marker]",
+     "param_id": "test-sin-marker",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.706766Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_front_matter_must_exist",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.804004Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_generated_block_replacement_is_idempotent",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.798842Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_marker_scanner_finds_decorators_params_and_unmarked_tests",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:27.709116Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_missing_required_field_is_rejected",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.806170Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_real_repository_specs_are_consistent",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0871,
+       "started_at": "2026-12-22T16:54:27.710120Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_unknown_priority_is_rejected_by_schema",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.801724Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_spec_validator.py::test_valid_specs_have_no_issues",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.799475Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-005",
+   "title": "Estadística de performance y baseline",
+   "priority": "P2",
+   "level": "unit",
+   "spec_hash": "sha256:c75f1aa9a6f88a4a",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_browser_options.py::test_exact_version_is_requested_to_selenium_manager",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0025,
+       "started_at": "2026-12-22T16:54:27.947460Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_browser_options.py::test_installed_browser_by_default",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:27.950614Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[absoluto-bajo]",
+     "param_id": "absoluto-bajo",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.879045Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[alerta-60]",
+     "param_id": "alerta-60",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.877481Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[alerta-70]",
+     "param_id": "alerta-70",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.876693Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[relativo-40]",
+     "param_id": "relativo-40",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.884041Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[relativo-bajo]",
+     "param_id": "relativo-bajo",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.879747Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[sin-baseline]",
+     "param_id": "sin-baseline",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.882566Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_alert_requires_both_relative_and_absolute_change[sin-medicion]",
+     "param_id": "sin-medicion",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.883239Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_baseline_needs_five_runs",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.881877Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_descriptive_statistics",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.880343Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_no_samples",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.875713Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_p95_requires_twenty_samples[19-False]",
+     "param_id": "19-False",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.878213Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_p95_requires_twenty_samples[20-True]",
+     "param_id": "20-True",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.881208Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_performance_stats.py::test_single_sample_has_no_stdev",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.884659Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_browser_version_pin[  -None]",
+     "param_id": "  -None",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.890796Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_browser_version_pin[-None]",
+     "param_id": "-None",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.885605Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_browser_version_pin[155.0.8059.39-155.0.8059.39]",
+     "param_id": "155.0.8059.39-155.0.8059.39",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.891431Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_browser_version_pin[None-None]",
+     "param_id": "None-None",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.888272Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_defaults_without_environment",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.888864Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_performance_samples_are_capped[0-1]",
+     "param_id": "0-1",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.886963Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_performance_samples_are_capped[10-10]",
+     "param_id": "10-10",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.889535Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_performance_samples_are_capped[3-3]",
+     "param_id": "3-3",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.887629Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_performance_samples_are_capped[500-10]",
+     "param_id": "500-10",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.886299Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_settings.py::test_settings_are_immutable",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.890116Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-006",
+   "title": "Validación del esquema de resultados",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:78f1324095644e2f",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_blocked_records_keep_reason_and_category",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.897379Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_invalid_fields_report_their_location[path0-sin-formato]",
+     "param_id": "path0-sin-formato",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.893940Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_invalid_fields_report_their_location[path1-ayer]",
+     "param_id": "path1-ayer",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.899594Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_invalid_fields_report_their_location[path2-P7]",
+     "param_id": "path2-P7",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.896575Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_levels_limit_which_cases_count_as_not_run",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.895813Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_normalizer_classifies_attempts_and_marks_not_run",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.893104Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_results_without_case_id_are_reported_not_silently_dropped",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.892322Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_secrets_are_redacted",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.898884Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_unknown_schema_version_is_rejected",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.898051Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_result_schema.py::test_valid_result_round_trips_through_json",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.894957Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-007",
+   "title": "Datos del dashboard sin y con historial",
+   "priority": "P2",
+   "level": "unit",
+   "spec_hash": "sha256:defeaab82de820ea",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_consistent_failure_is_not_flaky",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:28.066863Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_empty_history_is_no_data_not_zeros",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:28.068644Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_performance_series_compare_against_baseline_after_five_runs",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0005,
+       "started_at": "2026-12-22T16:54:28.069267Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_portal_builds_with_and_without_history",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0945,
+       "started_at": "2026-12-22T16:54:27.971562Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_runs_with_different_spec_are_not_comparable",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:28.067799Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_suspected_flaky_requires_alternation_in_comparable_runs",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:27.970311Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_dashboard_model.py::test_trend_and_case_history",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:27.969331Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-008",
+   "title": "Evaluación del quality gate",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:52fd7d853c4e3e04",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_alternative_policy_can_downgrade_p0_flaky_to_warning",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.943461Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p0-blocked]",
+     "param_id": "p0-blocked",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.933481Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p0-fail]",
+     "param_id": "p0-fail",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.936007Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p0-flaky]",
+     "param_id": "p0-flaky",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.945063Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p0-not-run]",
+     "param_id": "p0-not-run",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.935150Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p1-fail]",
+     "param_id": "p1-fail",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.940921Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p1-flaky]",
+     "param_id": "p1-flaky",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:26.936864Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p2-fail]",
+     "param_id": "p2-fail",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.941826Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[p2-flaky]",
+     "param_id": "p2-flaky",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.942710Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_default_policy[todo-pass]",
+     "param_id": "todo-pass",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.937798Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_known_defect_failure_is_visible_warning",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.944209Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_quarantine_downgrades_but_keeps_failure_visible",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.934306Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_quality_gate.py::test_versioned_policy_file_matches_documented_defaults",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0017,
+       "started_at": "2026-12-22T16:54:26.938516Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-009",
+   "title": "Oráculo de WordCounter reproduce las observaciones del spike",
+   "priority": "P1",
+   "level": "unit",
+   "spec_hash": "sha256:792da2ba174f7454",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_defective_observations_differ_from_correct_behaviour",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.925958Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation[\"don\\u2019t don't\"]",
+     "param_id": "\"don\\u2019t don't\"",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.932431Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation[\"e-commerce 2026 don't 3.5 x-ray\"]",
+     "param_id": "\"e-commerce 2026 don't 3.5 x-ray\"",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.924631Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['  hola   mundo  ']",
+     "param_id": "'  hola   mundo  '",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.923292Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['']",
+     "param_id": "''",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.923974Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['---']",
+     "param_id": "'---'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.905807Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['1,000 2.000']",
+     "param_id": "'1,000 2.000'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.928398Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['Caf\\xe9 caf\\xe9 CAF\\xc9']",
+     "param_id": "'Caf\\xe9 caf\\xe9 CAF\\xc9'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.922615Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['Hola, mundo. Hola; mundo! (hola)']",
+     "param_id": "'Hola, mundo. Hola; mundo! (hola)'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.929733Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['I am a an it is']",
+     "param_id": "'I am a an it is'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.908519Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['Salud salud SALUD bienestar Bienestar v]",
+     "param_id": "'Salud salud SALUD bienestar Bienestar v",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.921904Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['a b c']",
+     "param_id": "'a b c'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.907168Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['a\\\\u200bb']",
+     "param_id": "'a\\\\u200bb'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.929058Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['b c d']",
+     "param_id": "'b c d'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.906462Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['beta beta alfa alfa gamma gamma delta']",
+     "param_id": "'beta beta alfa alfa gamma gamma delta'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.905074Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['cafe\\u0301 caf\\xe9']",
+     "param_id": "'cafe\\u0301 caf\\xe9'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.931760Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['el la de que y en']",
+     "param_id": "'el la de que y en'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.916304Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['farmatodo cuida tu salud todos los dias]",
+     "param_id": "'farmatodo cuida tu salud todos los dias",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.919049Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['farmatodo farmatodo farmatodo farmatodo]",
+     "param_id": "'farmatodo farmatodo farmatodo farmatodo",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.909212Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola  mundo']",
+     "param_id": "'hola  mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.921197Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola - mundo']",
+     "param_id": "'hola - mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.917700Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola \\U0001f44b mundo \\U0001f30e']",
+     "param_id": "'hola \\U0001f44b mundo \\U0001f30e'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.909964Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola,mundo']",
+     "param_id": "'hola,mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.918380Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola.mundo']",
+     "param_id": "'hola.mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.927010Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola/mundo']",
+     "param_id": "'hola/mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.902838Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola\\\\n\\\\nmundo']",
+     "param_id": "'hola\\\\n\\\\nmundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.904360Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola\\\\r\\\\nmundo']",
+     "param_id": "'hola\\\\r\\\\nmundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.917007Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['hola\\u2014mundo']",
+     "param_id": "'hola\\u2014mundo'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.915526Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['linea uno\\\\nlinea dos\\\\nlinea tres']",
+     "param_id": "'linea uno\\\\nlinea dos\\\\nlinea tres'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.911364Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['mundo mundo hola hola']",
+     "param_id": "'mundo mundo hola hola'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.927711Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['naranja naranja naranja naranja naranja]",
+     "param_id": "'naranja naranja naranja naranja naranja",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.919824Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['ni\\xf1o ni\\xf1o cami\\xf3n cami\\xf3n cami\\xf3n acci\\xf3n']",
+     "param_id": "'ni\\xf1o ni\\xf1o cami\\xf3n cami\\xf3n cami\\xf3n acci\\xf3n'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.925300Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['pera naranja limon naranja pera naranja]",
+     "param_id": "'pera naranja limon naranja pera naranja",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:26.913407Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['salud']",
+     "param_id": "'salud'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.910682Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['should would could']",
+     "param_id": "'should would could'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.903528Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['test test. test! TEST?']",
+     "param_id": "'test test. test! TEST?'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.914854Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['the quick brown fox jumps over the lazy]",
+     "param_id": "'the quick brown fox jumps over the lazy",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0007,
+       "started_at": "2026-12-22T16:54:26.900717Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['the the the and and data data data data]",
+     "param_id": "'the the the and and data data data data",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.931035Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['uno\\\\tdos']",
+     "param_id": "'uno\\\\tdos'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.902088Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['uno\\\\u2003dos']",
+     "param_id": "'uno\\\\u2003dos'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.914153Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['uno\\\\xa0dos']",
+     "param_id": "'uno\\\\xa0dos'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.912054Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['xx yy zz']",
+     "param_id": "'xx yy zz'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.912735Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_oracle_matches_spike_observation['zorro \\xe1rbol \\xe1rbol zorro']",
+     "param_id": "'zorro \\xe1rbol \\xe1rbol zorro'",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.907850Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_profile_is_immutable",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.930385Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/product/test_wordcounter_oracle.py::test_top_keywords_uses_first_appearance_for_ties",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0001,
+       "started_at": "2026-12-22T16:54:26.920504Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-FW-010",
+   "title": "Plugin de recolección registra cada intento",
+   "priority": "P1",
+   "level": "integration",
+   "spec_hash": "sha256:2773bef9e2866d41",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/integration/test_collector_plugin.py::test_plugin_records_every_attempt_with_reruns",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0295,
+       "started_at": "2026-12-22T16:54:27.916845Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/integration/test_collector_plugin.py::test_reruns_can_be_disabled",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0518,
+       "started_at": "2026-12-22T16:54:27.863513Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-RPT-001",
+   "title": "Reporte resumen de ejecución",
+   "priority": "P0",
+   "level": "unit",
+   "spec_hash": "sha256:6ed32c1bb783d0af",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/unit/framework/test_summary_report.py::test_flaky_is_listed_apart_from_passed",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:27.821330Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_summary_report.py::test_html_summary_escapes_and_lists_failures",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0003,
+       "started_at": "2026-12-22T16:54:27.822193Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_summary_report.py::test_markdown_summary_has_totals_and_error_descriptions",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0004,
+       "started_at": "2026-12-22T16:54:27.820406Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/unit/framework/test_summary_report.py::test_run_without_failures_says_so",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.0002,
+       "started_at": "2026-12-22T16:54:27.819686Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-001",
+   "title": "Conteo básico de palabras",
+   "priority": "P0",
+   "level": "e2e",
+   "spec_hash": "sha256:2de208f264d7b9e9",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_word_count[frase-es]",
+     "param_id": "frase-es",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3662,
+       "started_at": "2026-12-22T16:55:52.663032Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_word_count[pangrama-en]",
+     "param_id": "pangrama-en",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3759,
+       "started_at": "2026-12-22T16:56:32.057348Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_word_count[una-palabra]",
+     "param_id": "una-palabra",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3667,
+       "started_at": "2026-12-22T16:56:09.203807Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-002",
+   "title": "Conteo básico de caracteres",
+   "priority": "P0",
+   "level": "e2e",
+   "spec_hash": "sha256:b6a4ef1f622744dc",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_character_count[frase-es]",
+     "param_id": "frase-es",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.4003,
+       "started_at": "2026-12-22T16:56:01.335412Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_character_count[pangrama-en]",
+     "param_id": "pangrama-en",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3823,
+       "started_at": "2026-12-22T16:56:18.669019Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_basic_character_count[una-palabra]",
+     "param_id": "una-palabra",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.369,
+       "started_at": "2026-12-22T16:56:30.008275Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-003",
+   "title": "Top 3 de Keyword Density sin empates",
+   "priority": "P0",
+   "level": "e2e",
+   "spec_hash": "sha256:5aebfd12775c8351",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_top_three_keywords[agrupado]",
+     "param_id": "agrupado",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3592,
+       "started_at": "2026-12-22T16:55:59.491908Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_top_three_keywords[intercalado]",
+     "param_id": "intercalado",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3696,
+       "started_at": "2026-12-22T16:56:34.253267Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-004",
+   "title": "Texto de ejemplo del PDF en WordCounter",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:cfb2a14360e4dc89",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_pdf_example_text",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3724,
+       "started_at": "2026-12-22T16:56:21.024919Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-005",
+   "title": "Espacios adicionales, iniciales y finales",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:d2a0025ec26cf93a",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_extra_spaces[bordes-y-multiples]",
+     "param_id": "bordes-y-multiples",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3687,
+       "started_at": "2026-12-22T16:56:04.660177Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_extra_spaces[doble-espacio]",
+     "param_id": "doble-espacio",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.392,
+       "started_at": "2026-12-22T16:55:09.677005Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-006",
+   "title": "Signos de puntuación",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:9aa56bb35bc41799",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_punctuation[guion-aislado]",
+     "param_id": "guion-aislado",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3727,
+       "started_at": "2026-12-22T16:56:07.224325Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_punctuation[puntuacion]",
+     "param_id": "puntuacion",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3722,
+       "started_at": "2026-12-22T16:56:11.044781Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-007",
+   "title": "Mayúsculas y minúsculas en Keyword Density",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:ded8a9da828f1f33",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_keyword_density_is_case_insensitive",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3569,
+       "started_at": "2026-12-22T16:56:16.697247Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-008",
+   "title": "Actualización del contenido",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:bc5e7261ebe7da4e",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_counters_follow_content_updates",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.8859,
+       "started_at": "2026-12-22T16:55:56.777833Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-009",
+   "title": "Borrado total del texto",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:e91e53e04eb768c4",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_clearing_text_resets_counters",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.5114,
+       "started_at": "2026-12-22T16:56:27.947339Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-010",
+   "title": "Texto multilínea",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:6c3e7dcbd331662a",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_multiline_text",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3827,
+       "started_at": "2026-12-22T16:55:50.891166Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-011",
+   "title": "Empates en el top 3 de Keyword Density",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:e28a0dbe4cdaa3d8",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_ties_are_ordered_by_first_appearance",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3961,
+       "started_at": "2026-12-22T16:55:54.903257Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-012",
+   "title": "Acentos y ñ (texto en español)",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:ec6e32a47cf7d526",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_spanish_accents",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.4625,
+       "started_at": "2026-12-22T16:55:48.664030Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-013",
+   "title": "Números, guiones y apóstrofes",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:cffd77fff31936ed",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_numbers_hyphens_and_apostrophes",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3744,
+       "started_at": "2026-12-22T16:56:23.292271Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-014",
+   "title": "Texto extenso",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:8f5c36016b3f9804",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_long_text",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3654,
+       "started_at": "2026-12-22T16:56:36.344709Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-015",
+   "title": "Comportamiento por defecto de Keyword Density con stop words",
+   "priority": "P1",
+   "level": "e2e",
+   "spec_hash": "sha256:b2583a738dbdda13",
+   "known_defect": null,
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_keyword_density_default_filters[numeros]",
+     "param_id": "numeros",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.375,
+       "started_at": "2026-12-22T16:56:25.898149Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_keyword_density_default_filters[stop-words]",
+     "param_id": "stop-words",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.4122,
+       "started_at": "2026-12-22T16:56:13.450758Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    },
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_keyword_density_default_filters[una-letra]",
+     "param_id": "una-letra",
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3653,
+       "started_at": "2026-12-22T16:55:46.630574Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-016",
+   "title": "Emojis y caracteres fuera del BMP",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:beff805e3f407136",
+   "known_defect": null,
+   "final_status": "FAIL",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_wordcounter.py::test_emoji_character_count_characterization",
+     "param_id": null,
+     "final_status": "FAIL",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "failed",
+       "duration_s": 10.066,
+       "started_at": "2026-12-22T16:55:11.732371Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Palabras (panel Details) para 'hola 👋 mundo 🌎': esperado 4, actual 2",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-016__default__a1.png",
+        "evidence/TC-WC-016__default__a1.html"
+       ]
+      },
+      {
+       "n": 2,
+       "outcome": "failed",
+       "duration_s": 10.0241,
+       "started_at": "2026-12-22T16:55:23.363335Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Palabras (panel Details) para 'hola 👋 mundo 🌎': esperado 4, actual 2",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-016__default__a2.png",
+        "evidence/TC-WC-016__default__a2.html"
+       ]
+      },
+      {
+       "n": 3,
+       "outcome": "failed",
+       "duration_s": 10.0382,
+       "started_at": "2026-12-22T16:55:35.006932Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Palabras (panel Details) para 'hola 👋 mundo 🌎': esperado 4, actual 2",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-016__default__a3.png",
+        "evidence/TC-WC-016__default__a3.html"
+       ]
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-017",
+   "title": "Reproducción BUG-WC-001: punto sin espacio",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:9b5f6ec3f614bc7b",
+   "known_defect": "BUG-WC-001",
+   "final_status": "PASS",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_known_defects.py::test_word_count_and_keyword_density_agree_on_dot_without_space",
+     "param_id": null,
+     "final_status": "PASS",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "passed",
+       "duration_s": 0.3718,
+       "started_at": "2026-12-22T16:54:55.795874Z",
+       "phase": "call",
+       "exception_type": null,
+       "message": null,
+       "category": null,
+       "evidence": []
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-018",
+   "title": "Reproducción BUG-WC-002: palabra formada solo por guiones",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:d98d8a183077497a",
+   "known_defect": "BUG-WC-002",
+   "final_status": "FAIL",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_known_defects.py::test_hyphen_only_token_is_not_a_keyword",
+     "param_id": null,
+     "final_status": "FAIL",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "failed",
+       "duration_s": 10.4818,
+       "started_at": "2026-12-22T16:54:43.626561Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Keyword Density para '---': esperado [], actual ['---=1']",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-018__default__a1.png",
+        "evidence/TC-WC-018__default__a1.html"
+       ]
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-019",
+   "title": "Reproducción BUG-WC-003: espacio no separable",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:cbfd1106f4295200",
+   "known_defect": "BUG-WC-003",
+   "final_status": "FAIL",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_known_defects.py::test_keyword_density_splits_on_non_breaking_space",
+     "param_id": null,
+     "final_status": "FAIL",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "failed",
+       "duration_s": 10.0631,
+       "started_at": "2026-12-22T16:54:31.971718Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Keyword Density para 'uno\\xa0dos': esperado ['uno=1', 'dos=1'], actual ['uno\\xa0dos=1']",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-019__default__a1.png",
+        "evidence/TC-WC-019__default__a1.html"
+       ]
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  },
+  {
+   "case_id": "TC-WC-020",
+   "title": "Reproducción BUG-WC-004: emojis en caracteres",
+   "priority": "P2",
+   "level": "e2e",
+   "spec_hash": "sha256:88fd4819b0253552",
+   "known_defect": "BUG-WC-004",
+   "final_status": "FAIL",
+   "executions": [
+    {
+     "nodeid": "tests/e2e/test_known_defects.py::test_each_emoji_counts_as_one_character",
+     "param_id": null,
+     "final_status": "FAIL",
+     "attempts": [
+      {
+       "n": 1,
+       "outcome": "failed",
+       "duration_s": 10.0622,
+       "started_at": "2026-12-22T16:54:57.772571Z",
+       "phase": "call",
+       "exception_type": "AssertionError",
+       "message": "Caracteres (panel Details) para 'hola 👋 mundo 🌎': esperado 14, actual 16",
+       "category": "assertion",
+       "evidence": [
+        "evidence/TC-WC-020__default__a1.png",
+        "evidence/TC-WC-020__default__a1.html"
+       ]
+      }
+     ],
+     "blocked_reason": null
+    }
+   ]
+  }
+ ],
+ "performance": [],
+ "summary": {
+  "specified": 43,
+  "executed": 43,
+  "passed": 39,
+  "flaky": 0,
+  "failed": 4,
+  "skipped": 0,
+  "blocked": 0,
+  "not_run": 0,
+  "attempts": 223,
+  "retries": 2,
+  "cases_with_retries": 1,
+  "flaky_rate": 0.0,
+  "first_attempt_pass_rate": 0.9069767441860465,
+  "final_pass_rate": 0.9069767441860465,
+  "duration_s": 130.258732,
+  "mean_case_duration_s": 1.6727767441860466,
+  "failures_by_category": {
+   "assertion": 6
+  }
+ },
+ "gate": {
+  "decision": "warn",
+  "reasons": [
+   "TC-WC-016 (P2) FAIL → warn [complementary]",
+   "TC-WC-018 (P2) FAIL por defecto conocido BUG-WC-002 → warn",
+   "TC-WC-019 (P2) FAIL por defecto conocido BUG-WC-003 → warn",
+   "TC-WC-020 (P2) FAIL por defecto conocido BUG-WC-004 → warn"
+  ]
+ }
+}
